@@ -7,19 +7,6 @@
       <stop offset="50%" stop-color="#e8ff80" />
       <stop offset="100%" stop-color="#bfff00" />
     </linearGradient>
-    <style>
-      @keyframes dash { to { stroke-dashoffset: -60; } }
-      @keyframes pulse { 0%,100% { opacity: 0.15; } 50% { opacity: 0.5; } }
-      @keyframes orbit { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-      @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
-      @keyframes glow { 0%,100% { filter: drop-shadow(0 0 4px #bfff00); } 50% { filter: drop-shadow(0 0 12px #bfff00); } }
-      .grid-line { stroke: #bfff00; stroke-width: 0.5; opacity: 0.12; }
-      .dash-line { stroke: #bfff00; stroke-width: 1; stroke-dasharray: 4 6; animation: dash 2s linear infinite; fill: none; }
-      .pulse-dot { animation: pulse 2s ease-in-out infinite; }
-      .title-text { font-family: system-ui, -apple-system, sans-serif; font-weight: 800; fill: url(#neonGrad); font-size: 28px; }
-      .sub-text { font-family: system-ui, -apple-system, sans-serif; fill: #8a8d93; font-size: 13px; }
-      .badge-text { font-family: system-ui, -apple-system, sans-serif; fill: #bfff00; font-size: 9px; font-weight: 700; letter-spacing: 1.5px; }
-    </style>
   </defs>
 
   <!-- Background grid -->

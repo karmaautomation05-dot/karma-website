@@ -5,20 +5,23 @@ const testimonials = [
   {
     name: 'Dr. Bhargava',
     role: 'Director, Bhargava Medical & Trauma Centre',
-    quote: 'Karma Automation built our multi-specialty hospital website using Next.js. The team delivered a fast, SEO-optimized site with departmental info, emergency services, and online consultation booking. Our patients love the seamless experience.',
+    quote: 'Karma Automation built bmtckanpur.in for our multi-specialty hospital. Patients can now book online consultations and access emergency service details effortlessly. It has truly improved how we reach and care for our community.',
     rating: 5,
+    website: 'bmtckanpur.in',
   },
   {
-    name: 'MedFemme Team',
-    role: 'Healthcare Provider',
-    quote: 'Karma Automation built our healthcare website on Next.js with appointment booking, patient resources, and a clean informational layout. The site is fast, mobile-friendly, and perfectly represents our brand.',
+    name: 'Dr. Priyanka Bhargava',
+    role: 'Director, MedFemme',
+    quote: 'With medfemme.in, Karma Automation gave us a patient-first platform for appointment scheduling and health education. The site is intuitive, mobile-friendly, and has noticeably reduced our front-desk workload.',
     rating: 5,
+    website: 'medfemme.in',
   },
   {
-    name: 'Rahul Gupta',
-    role: 'Small Business Owner, Kanpur',
-    quote: 'Our business website built by Karma Automation has been a game changer. The SEO optimization brought us consistent leads, and the design perfectly represents our brand.',
+    name: 'Nidhi Bhukania',
+    role: 'Health Coach',
+    quote: 'Karma Automation created coachnidhi.in — a warm and welcoming space where I can share wellness resources and book sessions with clients. It perfectly reflects my approach to holistic health coaching.',
     rating: 5,
+    website: 'coachnidhi.in',
   },
 ]
 
@@ -54,6 +57,16 @@ export default function TestimonialsPage() {
                 <div>
                   <p className="text-white text-[0.9rem] font-semibold">{t.name}</p>
                   <p className="text-[#8a8d93] text-[0.78rem]">{t.role}</p>
+                  {t.website && (
+                    <a
+                      href={`https://${t.website}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[#bfff00] text-[0.78rem] hover:underline inline-block mt-1"
+                    >
+                      {t.website}
+                    </a>
+                  )}
                 </div>
               </div>
             ))}

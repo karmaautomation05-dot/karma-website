@@ -15,6 +15,9 @@ export const metadata: Metadata = {
   title: "Karma Automation",
   description:
     "Full-spectrum web development, AI automation, and system integration company in Kanpur, India — building digital solutions for ambitious brands.",
+  icons: {
+    icon: "/karmafavicon.png",
+  },
   openGraph: {
     title: "Karma Automation",
     description:

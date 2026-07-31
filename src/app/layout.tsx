@@ -16,7 +16,12 @@ export const metadata: Metadata = {
   description:
     "Full-spectrum web development, AI automation, and system integration company in Kanpur, India — building digital solutions for ambitious brands.",
   icons: {
-    icon: "/karmafavicon.png",
+    icon: [
+      { url: "/karmafavicon.png", sizes: "96x96", type: "image/png" },
+      { url: "/karmafavicon.png", sizes: "32x32", type: "image/png" },
+    ],
+    shortcut: "/karmafavicon.png",
+    apple: "/karmafavicon.png",
   },
   openGraph: {
     title: "Karma Automation",

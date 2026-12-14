@@ -82,6 +82,7 @@ const keywordTabs = [
 ]
 
 export default function Footer() {
+  const currentYear = new Date().getFullYear()
   const [activeTab, setActiveTab] = useState(0)
 
   return (
@@ -183,7 +184,7 @@ export default function Footer() {
           </div>
 
           <div className="flex items-center justify-between max-md:flex-col max-md:gap-4 border-t border-[rgba(255,255,255,0.05)] pt-6">
-            <p className="text-[#8a8d93] text-[0.72rem]">© 2026 Karma Automation. All rights reserved.</p>
+            <p className="text-[#8a8d93] text-[0.72rem]">© {currentYear} Karma Automation. All rights reserved.</p>
             <div className="flex gap-6">
               <Link href="/Services/" className="text-[#8a8d93] text-[0.72rem] no-underline hover:text-white transition-colors duration-300">Services</Link>
               <Link href="/Contact/" className="text-[#8a8d93] text-[0.72rem] no-underline hover:text-white transition-colors duration-300">Get a Quote</Link>

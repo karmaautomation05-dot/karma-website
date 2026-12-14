@@ -37,6 +37,7 @@ function SocialIcon({ type }: { type: string }) {
 }
 
 export default function Hero() {
+  const currentYear = new Date().getFullYear()
   return (
     <section className="home-hero relative min-h-screen flex items-center overflow-hidden max-lg:overflow-visible max-lg:min-h-0 max-lg:block"
       style={{ background: '#050505' }}
@@ -59,7 +60,7 @@ export default function Hero() {
           <div>
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[rgba(191,255,0,0.2)] bg-[rgba(191,255,0,0.05)] text-[#bfff00] text-[0.7rem] font-semibold tracking-[0.5px] mb-6 max-md:mb-4">
               <span className="w-1.5 h-1.5 rounded-full bg-[#bfff00] inline-block animate-pulse" />
-              Available for New Projects • 2026
+              Available for New Projects • {currentYear}
             </div>
 
             <h1 className="text-[4.2rem] max-md:text-[2.5rem] max-sm:text-[2rem] font-extrabold leading-[1.05] tracking-[-1.5px] text-white mb-6 max-md:mb-4">

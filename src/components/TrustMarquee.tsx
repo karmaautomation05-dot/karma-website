@@ -1,7 +1,7 @@
 'use client'
 
 const brands = [
-  'Bhargava Medical & Trauma Centre', 'Medfemme',
+  'Bhargava Medical & Trauma Centre', 'Medfemme', 'Joint Clinic Kanpur', 'Bhargava Medicos', 'Karma Infratech',
 ]
 
 export default function TrustMarquee() {

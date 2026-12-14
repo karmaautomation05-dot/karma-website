@@ -24,6 +24,29 @@ const projects = [
     metrics: ['Admin Dashboard', 'Analytics'],
     bg: 'linear-gradient(145deg, rgba(191,255,0,0.06), rgba(0,229,255,0.06))'
   },
+  {
+    category: 'Healthcare',
+    title: 'Joint Clinic Kanpur',
+    desc: 'Joint clinic website built with Next.js in the same patient-first style as MedFemme.',
+    link: 'https://jointclinickanpur.com/',
+    metrics: ['Next.js', 'Healthcare', 'Live Website'],
+    bg: 'linear-gradient(145deg, rgba(0,229,255,0.08), rgba(0,0,0,0.3))'
+  },
+  {
+    category: 'Healthcare',
+    title: 'Bhargava Medicos',
+    desc: 'Medical store platform with patient and admin views for managing medicine stock & transparent government-aligned pricing.',
+    link: 'https://bhargavamedicos.in/',
+    metrics: ['Pharmacy', 'Admin Portal', 'Live Website'],
+    bg: 'linear-gradient(145deg, rgba(191,255,0,0.08), rgba(0,0,0,0.3))'
+  },
+  {
+    category: 'Construction',
+    title: 'Karma Infratech',
+    desc: 'Corporate website for a construction firm undertaking government and PSU infrastructure projects.',
+    metrics: ['Construction', 'Government & PSU'],
+    bg: 'linear-gradient(145deg, rgba(191,255,0,0.06), rgba(0,229,255,0.06))'
+  },
 ]
 
 export default function FeaturedWork() {

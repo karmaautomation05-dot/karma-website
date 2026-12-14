@@ -17,6 +17,26 @@ const projects = [
     tags: ['Next.js', 'Multi-specialty', 'Live Website'],
   },
   {
+    category: 'Healthcare',
+    title: 'Joint Clinic Kanpur',
+    desc: 'Joint clinic website built with Next.js in the same patient-first style as MedFemme — doctor profiles, service information, and appointment booking.',
+    link: 'https://jointclinickanpur.com/',
+    tags: ['Next.js', 'Healthcare', 'Live Website'],
+  },
+  {
+    category: 'Healthcare',
+    title: 'Bhargava Medicos',
+    desc: 'Medical store platform with separate patient and admin views for managing medicine stock, with transparent pricing in line with government directives.',
+    link: 'https://bhargavamedicos.in/',
+    tags: ['Next.js', 'Pharmacy', 'Admin Portal', 'Live Website'],
+  },
+  {
+    category: 'Construction',
+    title: 'Karma Infratech',
+    desc: 'Corporate website for a construction firm that undertakes government and PSU infrastructure projects.',
+    tags: ['Next.js', 'Construction', 'Government & PSU Projects'],
+  },
+  {
     category: 'Internal Tool',
     title: 'Hospital Dashboard',
     desc: 'Real-time web app for hospital administration — patient tracking, reporting, and analytics dashboard.',
